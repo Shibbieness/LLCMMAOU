@@ -1,0 +1,11 @@
+All rights reserved. 2026.
+
+This software and its associated documentation are proprietary.
+No license is granted to use, copy, modify, distribute, or deploy
+this software in any form, commercial or otherwise, without explicit
+written permission from the rights holder.
+
+Commercial licensing is available.
+For inquiries, contact the repository owner directly.
+
+A full open-source license will be added upon business entity formation.
